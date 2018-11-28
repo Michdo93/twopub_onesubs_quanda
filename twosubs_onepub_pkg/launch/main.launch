@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch> 
+    
+    <node   name="publisher_desiredcounts"
+            pkg="twosubs_onepub_pkg"
+            type="publisher_desiredcounts.py"
+            args=""
+            output="screen"/>
+            
+    <node   name="publisher_encoder"
+            pkg="twosubs_onepub_pkg"
+            type="publisher_encoder.py"
+            args=""
+            output="screen"/>
+            
+    <node   name="subscriber"
+            pkg="twosubs_onepub_pkg"
+            type="subscriber.py"
+            args=""
+            output="screen"/>
+    
+    
+    
+</launch>
